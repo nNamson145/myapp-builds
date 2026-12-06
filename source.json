@@ -11,6 +11,13 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "2",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/nNamson145/myapp-builds/releases/download/v1.0.0-2/MyApp.ipa",
+          "size": 4201925
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1",
           "date": "2026-12-06",
           "downloadURL": "https://github.com/nNamson145/myapp-builds/releases/download/v1.0.0-1/MyApp.ipa",
