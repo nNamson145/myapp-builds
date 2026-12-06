@@ -1,0 +1,22 @@
+{
+  "name": "MyApp Builds",
+  "identifier": "com.example.myapp.source",
+  "apps": [
+    {
+      "name": "MyApp",
+      "bundleIdentifier": "com.example.myapp",
+      "developerName": "Team",
+      "localizedDescription": "Bản build nội bộ để test.",
+      "iconURL": "",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/nNamson145/myapp-builds/releases/download/v1.0.0-1/MyApp.ipa",
+          "size": 4201926
+        }
+      ]
+    }
+  ]
+}
